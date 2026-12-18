@@ -1,0 +1,16 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1 · Learning to assign labels](docs/01.md)
+- [2 · Grow a tree by partitioning examples](docs/02.md)
+- [3 · Reason with missing measurements](docs/03.md)
+- [4 · Replace branches that do not earn their complexity](docs/04.md)
+- [5 · Turning decision paths into rules](docs/05.md)
+- [6 · Learning from a changing subset](docs/06.md)
+- [7 · Combining categorical values in a split](docs/07.md)
+- [8 · Asking a classifier to explain a prediction](docs/08.md)
+- [9 · Working with the historical programs](docs/09.md)
+- [10 · Where tree induction struggles](docs/10.md)
+- [11 · Extensions worth investigating](docs/11.md)
+- [Appendix · Reading or writing a tree learner](docs/app-a.md)
+- [Sources and edition notes](docs/references.md)

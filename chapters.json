@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1 · Learning to assign labels",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2 · Grow a tree by partitioning examples",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3 · Reason with missing measurements",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4 · Replace branches that do not earn their complexity",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5 · Turning decision paths into rules",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6 · Learning from a changing subset",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7 · Combining categorical values in a split",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8 · Asking a classifier to explain a prediction",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9 · Working with the historical programs",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10 · Where tree induction struggles",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11 · Extensions worth investigating",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "Appendix · Reading or writing a tree learner",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Sources and edition notes",
+    "file": "docs/references.md"
+  }
+]
